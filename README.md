@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Senthil Kumar
 
-I'm a **Platform / DevOps / DevSecOps Engineer** passionate about building secure, scalable, reliable, and highly available infrastructure. With 3+ years of experience in the software engineering ecosystem, I enjoy bridging the gap between development, infrastructure, security, and operations to deliver reliable production-ready systems.
+I'm a **Platform / DevOps / DevSecOps Engineer** passionate about building secure, scalable, reliable, and highly available infrastructure. With 2.5+ years of experience in the software engineering ecosystem, I enjoy bridging the gap between development, infrastructure, security, and operations to deliver reliable production-ready systems.
 
 ### ⚙️ What I Work With
 
