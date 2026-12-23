@@ -1,27 +1,34 @@
-👋 Hi, I'm Senthil Kumar
+# 👋 Hi, I'm Senthil Kumar
 
-I'm a Software Developer passionate about building secure, scalable, and reliable backend applications. With 3+ years of experience working with the JavaScript/TypeScript ecosystem, I enjoy taking products from ideas to production.
+I'm a **Platform / DevOps / DevSecOps Engineer** passionate about building secure, scalable, reliable, and highly available infrastructure. With 3+ years of experience in the software engineering ecosystem, I enjoy bridging the gap between development, infrastructure, security, and operations to deliver reliable production-ready systems.
 
-🔧 What I work with
+### ⚙️ What I Work With
 
-Backend development with Node.js, TypeScript, Express.js, REST & GraphQL
+- **Platform Engineering & SRE:** Infrastructure automation, system reliability, observability, monitoring, incident management, and performance optimization.
+- **DevOps & CI/CD:** Building and automating CI/CD pipelines, deployment workflows, infrastructure provisioning, and release automation.
+- **Cloud & Infrastructure:** Cloud infrastructure, Linux administration, networking, virtualization, containerization, and infrastructure management.
+- **Containerization & Orchestration:** Docker, Kubernetes, container security, and workload management.
+- **Infrastructure as Code (IaC):** Automating infrastructure provisioning, configuration management, and environment consistency.
+- **DevSecOps & Security Automation:** Integrating security into CI/CD pipelines, vulnerability scanning, dependency management, secrets detection, and security automation.
 
-Building scalable APIs, event-driven systems, and webhook pipelines
+### 🛡️ Security & Reliability Mindset
 
-Application & Product Security and secure software development
+I'm particularly interested in **Platform Security, DevSecOps, Cloud Security, and Site Reliability Engineering**. I believe security and reliability should be built into every layer of the infrastructure and software delivery lifecycle.
 
-DevSecOps, CI/CD security automation, vulnerability management, and secure API design
+My experience and areas of interest include OWASP security concepts, Semgrep, Gitleaks, Snyk, Trivy, OWASP ZAP, secure API design, dependency security, authentication, authorization, and vulnerability management.
 
-🛡️ I'm particularly interested in Application Security and Product Security. I enjoy understanding how systems work, identifying security weaknesses, and building practical solutions to make applications more secure. My experience includes working with OWASP security concepts, Semgrep, Gitleaks, Snyk, Trivy, OWASP ZAP, dependency security, authentication, authorization, and multi-tenant isolation.
+### 🚀 What Drives Me
 
-🚀 I believe great software should not only be functional—it should also be secure, reliable, and built to make a meaningful impact.
+I enjoy understanding how systems work under the hood, automating repetitive operational tasks, improving deployment processes, strengthening infrastructure security, and building platforms that help engineering teams ship software faster and more reliably.
 
-🌱 Currently exploring and learning more about Backend Architecture, Product Security, Application Security, and DevSecOps.
+I believe great infrastructure should be **automated, observable, secure, resilient, and scalable**.
 
-📫 Let's connect and build something meaningful!
+### 🌱 Currently Exploring
 
-📧 senthiljaishankaran@gmail.com
+Platform Engineering, Site Reliability Engineering (SRE), DevOps, DevSecOps, Cloud Infrastructure, Kubernetes, Infrastructure as Code, Linux Systems, Observability, and Cloud Security.
 
-💼 LinkedIn: linkedin.com/in/senthikumar-jayasankaran-172a0b34b
+### 📫 Let's Connect and Build Something Meaningful!
 
-🐙 GitHub: github.com/senthiljaishankaran
+- 📧 **Email:** senthiljaishankaran@gmail.com
+- 💼 **LinkedIn:** [linkedin.com/in/senthikumar-jayasankaran-172a0b34b](https://linkedin.com/in/senthikumar-jayasankaran-172a0b34b)
+- 🐙 **GitHub:** [github.com/senthiljaishankaran](https://github.com/senthiljaishankaran)
